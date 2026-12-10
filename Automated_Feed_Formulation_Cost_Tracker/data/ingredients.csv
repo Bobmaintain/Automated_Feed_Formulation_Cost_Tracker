@@ -1,0 +1,11 @@
+ingredient,price_per_kg_usd,crude_protein_pct,metabolizable_energy_kcal_kg,calcium_pct,available_phosphorus_pct,lysine_pct,methionine_pct,crude_fiber_pct,min_inclusion_pct,max_inclusion_pct
+Yellow Corn,0.28,8.5,3350,0.03,0.08,0.26,0.18,2.2,35,65
+Soybean Meal,0.52,46.5,2450,0.29,0.22,2.85,0.65,3.9,15,40
+Wheat Bran,0.22,16.0,1700,0.13,0.38,0.58,0.25,10.5,0,15
+Vegetable Oil,1.10,0,8800,0,0,0,0,0,0,5
+Limestone,0.08,0,0,38.0,0,0,0,0,0,10
+Dicalcium Phosphate,0.75,0,0,23.0,18.0,0,0,0,0,3
+Salt,0.12,0,0,0,0,0,0,0,0.2,0.5
+Vitamin Mineral Premix,2.00,0,0,0,0,0,0,0,0.25,1
+DL-Methionine,3.50,0,0,0,0,0,99.0,0,0.15,0.35
+L-Lysine HCl,1.80,0,0,0,0,78.0,0,0,0.10,0.35

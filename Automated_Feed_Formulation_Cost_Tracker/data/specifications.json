@@ -1,0 +1,60 @@
+{
+  "broiler_starter": {
+    "description": "Illustrative broiler starter specification; validate against your local nutritionist and production standard.",
+    "batch_kg": 1000,
+    "nutrients": {
+      "crude_protein_pct": {
+        "min": 20.0,
+        "max": 23.0
+      },
+      "metabolizable_energy_kcal_kg": {
+        "min": 2950
+      },
+      "calcium_pct": {
+        "min": 0.8,
+        "max": 1.05
+      },
+      "available_phosphorus_pct": {
+        "min": 0.4
+      },
+      "lysine_pct": {
+        "min": 1.1
+      },
+      "methionine_pct": {
+        "min": 0.45
+      },
+      "crude_fiber_pct": {
+        "max": 5.5
+      }
+    }
+  },
+  "broiler_grower": {
+    "description": "Illustrative broiler grower specification; validate before commercial use.",
+    "batch_kg": 1000,
+    "nutrients": {
+      "crude_protein_pct": {
+        "min": 18.5,
+        "max": 21.5
+      },
+      "metabolizable_energy_kcal_kg": {
+        "min": 3000
+      },
+      "calcium_pct": {
+        "min": 0.75,
+        "max": 1.0
+      },
+      "available_phosphorus_pct": {
+        "min": 0.35
+      },
+      "lysine_pct": {
+        "min": 1.0
+      },
+      "methionine_pct": {
+        "min": 0.4
+      },
+      "crude_fiber_pct": {
+        "max": 6.0
+      }
+    }
+  }
+}
